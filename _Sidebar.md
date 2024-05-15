@@ -1,1 +1,1 @@
-Customer-related functions
+Customers
